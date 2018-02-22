@@ -10,11 +10,19 @@
   * väärtuse (_value_) ja elemendi sisu(_innerHTML_) tagastamine ja muutmine
   * uue elemendi loomine
   * elemendi lisamine teise elemendi sisse
+### Kommentaar
+```javascript
+// Üherealine kommentaar
 
+/*
+Kommentaari plokk
+*/
+```
 ### Muutuja
 ```javascript
-var arv1 = 1;
-var arv2 = 2;
+var arv1 = 1; // funktsiooni skoobiga muutuja (function scope)
+let arv2 = 2; // plokk skoobiga muutuja (block scope)
+const PI = 3.14; // konstanti ei saa muuta peale selle defineerimist
 ```
 ### Massiiv
 ```javascript
