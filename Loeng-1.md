@@ -1,6 +1,4 @@
-# Loeng 1
-
-**Teemad:**
+## **Teemad:**
 * Alustalade kordamine
 * Javascripti süntaks
   * muutuja
@@ -12,3 +10,26 @@
   * väärtuse (_value_) ja elemendi sisu(_innerHTML_) tagastamine ja muutmine
   * uue elemendi loomine
   * elemendi lisamine teise elemendi sisse
+
+### Muutuja
+```javascript
+var arv1 = 1;
+var arv2 = 2;
+```
+### Massiiv
+```javascript
+var massiiv = [];
+```
+### Tsükkel
+
+Kuvame `for` tsükli abil massiivi sisu
+
+```javascript
+for(var i = 0; i < massiiv.length; i++) {
+    console.log(massiiv[i]);
+}
+```
+### Funktsioon
+```javascript
+
+```
