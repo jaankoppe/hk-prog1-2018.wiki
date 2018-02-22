@@ -1,10 +1,10 @@
 ## **Teemad:**
 * Alustalade kordamine
 * Javascripti süntaks
-  * muutuja
-  * massiiv
-  * for tsükkel
-  * funktsioon
+  * [muutuja](#muutuja)
+  * [massiiv](#massiiv)
+  * [for tsükkel](#tsükkel)
+  * [funktsioon](#funktsioon)
 * browseri console ning sinna logimine
 * HTML elemendiga manipuleerimine
   * väärtuse (_value_) ja elemendi sisu(_innerHTML_) tagastamine ja muutmine
