@@ -1,5 +1,5 @@
 ## **Teemad:**
-* Alustalade kordamine
+* [Javascript browseris](#javascript-browseris)
 * Javascripti süntaks
   * [muutuja](#muutuja)
   * [massiiv](#massiiv)
@@ -10,6 +10,11 @@
   * väärtuse (_value_) ja elemendi sisu(_innerHTML_) tagastamine ja muutmine
   * uue elemendi loomine
   * elemendi lisamine teise elemendi sisse
+
+## Javascript browseris
+Javascripti tüüpiline keskkond (_environment_) on browser, kus on defineeritud `window` objekt, mille kaudu saab ligi kõikidele browseri omadustele ja meetoditele, mida saame javascripti abil kasutada, et luua interaktiivsust veebilehel.
+
+
 ### Kommentaar
 ```javascript
 // Üherealine kommentaar
