@@ -1,6 +1,6 @@
 ## **Teemad:**
 * [Javascript browseris](#javascript-browseris)
-* Javascripti süntaks
+* [Javascripti süntaks](#javascripti-süntaks)
   * [muutuja](#muutuja)
   * [massiiv](#massiiv)
   * [for tsükkel](#tsükkel)
@@ -12,8 +12,15 @@
   * elemendi lisamine teise elemendi sisse
 
 ## Javascript browseris
+Javascripti kasutamiseks tuleb lisada HTML faili <script> element. Üks võimalus on selle elemendi sisse otse skripti kirjutada, teine võimalus on kasutada eraldi javascripti faili mis on lisatud sama elemendi kaudu kuid millele on lisatud _src_ atribuut: `<script src="skript.js">`
+
+Järgmises viites on kõik täpsemalt lahti seletatud:
+[How To Add JavaScript to HTML](https://www.digitalocean.com/community/tutorials/how-to-add-javascript-to-html)
+
 Javascripti tüüpiline keskkond (_environment_) on browser, kus on defineeritud `window` objekt, mille kaudu saab ligi kõikidele browseri omadustele ja meetoditele, mida saame javascripti abil kasutada, et luua interaktiivsust veebilehel.
 
+## Javascripti süntaks
+[ Understanding Syntax and Code Structure in JavaScript](https://www.digitalocean.com/community/tutorials/understanding-syntax-and-code-structure-in-javascript)
 
 ### Kommentaar
 ```javascript
