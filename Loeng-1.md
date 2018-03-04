@@ -10,6 +10,7 @@
   * väärtuse (_value_) ja elemendi sisu(_innerHTML_) tagastamine ja muutmine
   * uue elemendi loomine
   * elemendi lisamine teise elemendi sisse
+* [Versioonihaldus](#versioonihaldus)
 
 ## Javascript browseris
 Javascripti kasutamiseks tuleb lisada HTML faili <script> element. Üks võimalus on selle elemendi sisse otse skripti kirjutada, teine võimalus on kasutada eraldi javascripti faili mis on lisatud sama elemendi kaudu kuid millele on lisatud _src_ atribuut: `<script src="skript.js">`
@@ -53,3 +54,16 @@ for(var i = 0; i < massiiv.length; i++) {
 ```javascript
 
 ```
+
+## Versioonihaldus
+
+Loengus proovisime läbi kõige lihtsama variandi kuidas versioonihaldust teha ning natuke püüdsin ka rääkida, miks see parem on kui lihtsalt FTP kaudu faile edasi-tagasi liigutada.
+
+Git ei ole lihtsalt alternatiiv FTP -le, sest FTP on File Transfer Protocol, ehk protokoll, mis on mõeldud nagu nimigi ütleb, failide edastamiseks. Git on aga versioonihaldus ning lisaks failide edastamise, salvestab kogu ajaloo ning võimaldab nendesse punktidesse tagasi minna. See annab võimaluse töötada meeskonnaga korraga ühe ja sama koodiga korraga nii, et ei tekiks suurt segadust.
+
+Veebiagentuurid ja ka teised tarkvaraarendusega tegelevad ettevõtted kasutavad kõik oma töövoos mingisugust versioonihaldussüsteemi, sellepärast peab ka selle selgeks saama.
+
+Lisan ühe viite, kus seletatakse lihtsalt ja samm-sammult analoogselt loengus tehtule:
+[Getting Started with Git](https://www.taniarascia.com/getting-started-with-git/)
+
+Ametlik GIT-i veebileht: [https://git-scm.com/](https://git-scm.com/)
