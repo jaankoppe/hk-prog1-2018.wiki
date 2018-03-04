@@ -1,4 +1,5 @@
 ## **Teemad:**
+* [Mis on Javascript](#mis-on-javascript)
 * [Javascript browseris](#javascript-browseris)
 * [Javascripti süntaks](#javascripti-süntaks)
   * [muutuja](#muutuja)
@@ -11,6 +12,13 @@
   * uue elemendi loomine
   * elemendi lisamine teise elemendi sisse
 * [Versioonihaldus](#versioonihaldus)
+
+## Mis on Javascript
+Javascript on skriptikeel, mis algselt loodi veebilehtedele interaktiivsuse lisamiseks. Praeguseks on see täisfunktsionaalne programmeerimiskeel.
+
+[Wikipedia](https://en.wikipedia.org/wiki/JavaScript)
+[Javascript Basics | MDN](https://developer.mozilla.org/en-US/docs/Learn/Getting_started_with_the_web/JavaScript_basics)
+[Javascript Building Blocks](https://developer.mozilla.org/en-US/docs/Learn/JavaScript/Building_blocks)
 
 ## Javascript browseris
 Javascripti kasutamiseks tuleb lisada HTML faili <script> element. Üks võimalus on selle elemendi sisse otse skripti kirjutada, teine võimalus on kasutada eraldi javascripti faili mis on lisatud sama elemendi kaudu kuid millele on lisatud _src_ atribuut: `<script src="skript.js">`
