@@ -37,9 +37,12 @@ Järgmises viites on kõik täpsemalt lahti seletatud:
 Javascripti tüüpiline keskkond (_environment_) on browser, kus on defineeritud `window` objekt, mille kaudu saab ligi kõikidele browseri omadustele ja meetoditele, mida saame javascripti abil kasutada, et luua interaktiivsust veebilehel.
 
 ## Javascripti süntaks
+
 [ Understanding Syntax and Code Structure in JavaScript](https://www.digitalocean.com/community/tutorials/understanding-syntax-and-code-structure-in-javascript)
 
 ### Kommentaar
+
+Kommentaarid on koodiosad, mis on mõeldud inimestele, ning arvuti jätab need osad vahele. Kommentaarid on kasulikud koodi dokumenteerimiseks, et hiljem koodi juurde tagasitulles on lihtsam aru saada mida konkreetne koodiosa teeb.
 ```javascript
 // Üherealine kommentaar
 
@@ -48,12 +51,20 @@ Kommentaari plokk
 */
 ```
 ### Muutuja
+Muutujate defineerimiseks kasutatakse kolme erinevat märksõna (_keyword_): `var`, `let` ja `const`  
+`var` ja `let` kasutatakse selliste muutujate defineerimiseks mida saab muuta.  
+`const` on tegelikult konstant, ning ei ole muutuv, seega tegelikult ei saa teda nimetada kui muutujat, kuid antud juhendis on see parim koht selle välja toomiseks. Konstandi väärtust **muuta ei saa**
 ```javascript
 var arv1 = 1; // funktsiooni skoobiga muutuja (function scope)
 let arv2 = 2; // plokk skoobiga muutuja (block scope)
-const PI = 3.14; // konstanti ei saa muuta peale selle defineerimist
+const PI = 3.14; // konstanti ei saa muuta peale selle defineerimist. Konstant on samuti plokk skoobiga  
+
 ```
+Järgnevas viites on hästi ära seletatud funktsiooni skoobi ja plokk skoobi erinevused:  
+[function scope vs. block scope](https://edgecoders.com/function-scopes-and-block-scopes-in-javascript-25bbd7f293d7)
+
 ### Massiiv
+Massiiv ehk Array on javascriptis loend, mis võib korraga sisaldada kõiki teisi tüüpi andmeid.
 ```javascript
 var massiiv = [];
 ```
