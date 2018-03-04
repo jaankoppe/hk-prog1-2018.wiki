@@ -98,7 +98,7 @@ console.log(c); //50
 ### Objekt
 Esimeses loengus objektidest ei rääkinud palju, kuid seletan selle siin ära, sest ülejäänud osad on ka siin, siis on kõik ühes kohas.
 
-Lihtsa objekti defineeritakse loogeliste sulgude abil: `{}`. Objektide eripära on see, et talle saab anda omadusi, mis võivad olla ükskõik mis tüüpi andmed. Näiteks kui me tahame palli kuvada ekraanil, siis meil on vaja teada palli asukohta ehk x ja y väärtust, ning palli suurust, ehk siis selle raadius. See tähendab, et meil on vaja minimaalselt kolme väärtust.
+Tavaline lihtne objekt defineeritakse loogeliste sulgude abil: `{}`. Objektide eripära on see, et talle saab anda omadusi, mis võivad olla ükskõik mis tüüpi andmed. Näiteks kui me tahame palli kuvada ekraanil, siis meil on vaja teada palli asukohta ehk x ja y väärtust, ning palli suurust, ehk siis selle raadius. See tähendab, et meil on vaja minimaalselt kolme väärtust.
 ```javascript
 var pall = {};
 pall.x = 10;
