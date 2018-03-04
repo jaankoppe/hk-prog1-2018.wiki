@@ -15,10 +15,18 @@
 
 ## Mis on Javascript
 Javascript on skriptikeel, mis algselt loodi veebilehtedele interaktiivsuse lisamiseks. Praeguseks on see täisfunktsionaalne programmeerimiskeel.
+Kasutusalad:
+* Eesrakendused (frontend)
+* Tagarakendused (backend) - [Node.js](https://nodejs.org/en/)
+* Andmebaasi süntaks - [MongoDB](https://www.mongodb.com/)
+* Töölauarakendused - [Electron](https://electronjs.org/)
+* Robootika - [JohnnyFive](http://johnny-five.io/)
 
-[Wikipedia](https://en.wikipedia.org/wiki/JavaScript)
-[Javascript Basics | MDN](https://developer.mozilla.org/en-US/docs/Learn/Getting_started_with_the_web/JavaScript_basics)
-[Javascript Building Blocks](https://developer.mozilla.org/en-US/docs/Learn/JavaScript/Building_blocks)
+Sellel kursusel keskendume pigem üldistele programmeerimise põhimõtetele ning seda läbi browseripõhiste eesrakenduste.
+
+[Wikipedia](https://en.wikipedia.org/wiki/JavaScript)  
+[Javascript Basics | MDN](https://developer.mozilla.org/en-US/docs/Learn/Getting_started_with_the_web/JavaScript_basics)  
+[Javascript Building Blocks](https://developer.mozilla.org/en-US/docs/Learn/JavaScript/Building_blocks)  
 
 ## Javascript browseris
 Javascripti kasutamiseks tuleb lisada HTML faili <script> element. Üks võimalus on selle elemendi sisse otse skripti kirjutada, teine võimalus on kasutada eraldi javascripti faili mis on lisatud sama elemendi kaudu kuid millele on lisatud _src_ atribuut: `<script src="skript.js">`
