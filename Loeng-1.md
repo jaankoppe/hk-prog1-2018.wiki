@@ -64,24 +64,56 @@ Järgnevas viites on hästi ära seletatud funktsiooni skoobi ja plokk skoobi er
 [function scope vs. block scope](https://edgecoders.com/function-scopes-and-block-scopes-in-javascript-25bbd7f293d7)
 
 ### Massiiv
-Massiiv ehk Array on javascriptis loend, mis võib korraga sisaldada kõiki teisi tüüpi andmeid.
+Massiiv ehk Array on javascriptis loend, mis võib korraga sisaldada kõiki teisi tüüpi andmeid. Tüüpiliselt lisatakse loendisse sarnaseid või sama tüübiga andmeid, mida siis tsükliga läbi käiakse. Massiivi lisatud andmed on massiivi liikmed, ning nende väärtused saab tagastada kasutades **indeksit**, mis hakkavad pihta 0 -st,
 ```javascript
-var massiiv = [];
+var massiiv = ["üks", "kaks", "kolm"];
+console.log(massiiv[0]); // "üks"
 ```
 ### Tsükkel
 
-Kuvame `for` tsükli abil massiivi sisu
+Kuvame `for` tsükli abil massiivi sisu. Kuna massiivi loendamine hakkab nullist, siis et kogu massiivi sisu tagastada, peame tsüklit alustama 0-st ning ning tsükkel peab käima seni, kuni indeks on väiksem kui massiivi suurus (`i < massiiv.length`)
+
 
 ```javascript
+var massiiv = ["üks", "kaks", "kolm"];
+console.log(massiiv.length); // 3
 for(var i = 0; i < massiiv.length; i++) {
     console.log(massiiv[i]);
 }
+
+üks  
+kaks  
+kolm  
 ```
 ### Funktsioon
+Funktsioon on jupp koodi, mis on üldiselt mõeldud korduvaks kasutamiseks, et vältida koodi kordumist. Funktsioonile saab kaasa anda parameetreid ning funktsioon saab ka tagastada väärtuse.
 ```javascript
+var pindala = function(a,b) {
+  return a*b;
+}
+
+var s = pindala(10,5);
+console.log(c); //50
+```
+### Objekt
+Esimeses loengus objektidest ei rääkinud palju, kuid seletan selle siin ära, sest ülejäänud osad on ka siin, siis on kõik ühes kohas.
+
+Lihtsa objekti defineeritakse loogeliste sulgude abil: `{}`. Objektide eripära on see, et talle saab anda omadusi, mis võivad olla ükskõik mis tüüpi andmed. Näiteks kui me tahame palli kuvada ekraanil, siis meil on vaja teada palli asukohta ehk x ja y väärtust, ning palli suurust, ehk siis selle raadius. See tähendab, et meil on vaja minimaalselt kolme väärtust.
+```javascript
+var pall = {};
+pall.x = 10;
+pall.y = 10;
+pall.r = 20;
+
+// teine viis on objekti loomisel kohe omaduste määramine:
+var pall = {
+  x: 10,
+  y: 10,
+  r: 20
+};
+
 
 ```
-
 ## Versioonihaldus
 
 Loengus proovisime läbi kõige lihtsama variandi kuidas versioonihaldust teha ning natuke püüdsin ka rääkida, miks see parem on kui lihtsalt FTP kaudu faile edasi-tagasi liigutada.
