@@ -160,11 +160,12 @@ See ei anna meile eriti lisainfot selle elemendi kohta. Igal elemendil on vaikim
 ![](http://tigu.hk.tlu.ee/~jaan.koppe/img/html-element-konsool.png)  
 _Noolte peale vajutades, avaneb selline pilt._  
 
-Selle elemendi sisu, ehk mis elemendi avaneva ja lõppeva tag-i vahepeal ( `<h1>sisu</h1>` ) omaduseks on `innerHTML`
+Elemendi sisu omaduseks on `innerHTML` - elemendi avaneva ja lõppeva tag-i vahepeal ( `<h1>sisu</h1>` )
 ```javascript
 console.log(pealkiri.innerHTML); // ""
 pealkiri.innerHTML = "See on pealkiri";
-console.log(pealkiri) // "See on pealkiri"
+console.log(pealkiri); // <h1 id="pealkiri">See on pealkiri</h1>
+console.log(pealkiri.innerHTML); // "See on pealkiri"
 
 /*
 innerHTML nagu nimigi ütleb, on elemendi "sisemine HTML", ehk siis selles elemendis olev html kood,  
