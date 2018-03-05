@@ -1,1 +1,2 @@
-# Loeng 2
+## Teemad
+1. 
