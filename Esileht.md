@@ -1,6 +1,7 @@
 # RIF17 | Programmeerimine I
 
 Siia koguneb kursuse info, loengutes tehtud näidete info, materjal ja viited.
+Iga loengu juures on ka läbivalt viiteid materjalidele.
 
 **Loengud**
 1. [22. veebruar](https://github.com/jaankoppe/hk-prog1-2018/wiki/Loeng-1)
