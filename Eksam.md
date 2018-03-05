@@ -12,3 +12,4 @@ PS - populaarseid "Todo app"-e näha ei soovi, neid on terve internet täis.
 ### Tingimused
 * Rakendus peab jälgima OOP põhimõtteid
 * Andmevahetus JSON formaadis läbi HTTP päringute
+* ... (täieneb)
