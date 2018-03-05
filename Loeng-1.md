@@ -1,13 +1,14 @@
 ## **Teemad:**
 * [Mis on Javascript](#mis-on-javascript)
 * [Javascript browseris](#javascript-browseris)
+* [browseri konsool ning sinna logimine](#browseri-konsool)
 * [Javascripti süntaks](#javascripti-süntaks)
   * [muutuja](#muutuja)
   * [massiiv](#massiiv)
   * [for tsükkel](#tsükkel)
   * [funktsioon](#funktsioon)
-* browseri console ning sinna logimine
-* HTML elemendiga manipuleerimine
+  * [objekt](#objekt)
+* [HTML manipuleerimine](#html-manipuleerimine)
   * väärtuse (_value_) ja elemendi sisu(_innerHTML_) tagastamine ja muutmine
   * uue elemendi loomine
   * elemendi lisamine teise elemendi sisse
@@ -35,6 +36,15 @@ Järgmises viites on kõik täpsemalt lahti seletatud:
 [How To Add JavaScript to HTML](https://www.digitalocean.com/community/tutorials/how-to-add-javascript-to-html)
 
 Javascripti tüüpiline keskkond (_environment_) on browser, kus on defineeritud `window` objekt, mille kaudu saab ligi kõikidele browseri omadustele ja meetoditele, mida saame javascripti abil kasutada, et luua interaktiivsust veebilehel.
+
+## Browseri konsool
+Browseri Developer Tools on veebiarendajatele väga oluline tööriist, mis aitavad väga palju veebiarendusele kaasa. Seal on palju kasulikke omadusi, kuid selle aine raames on kõige olulisem "Console" aken.  
+Selles aknas saame me kirjutada aktiivse HTML dokumendi sisse javascripti koodi ning vastupidi saame selles HTML failis oleva koodi kaudu logida sinna konsooli tagasi.
+
+```javascript
+console.log("tere"); // logib konsooli aknasse: tere
+```
+[How To Use the JavaScript Developer Console](https://www.digitalocean.com/community/tutorials/how-to-use-the-javascript-developer-console)
 
 ## Javascripti süntaks
 
@@ -71,8 +81,8 @@ console.log(massiiv[0]); // "üks"
 ```
 ### Tsükkel
 
-Kuvame `for` tsükli abil massiivi sisu. Kuna massiivi loendamine hakkab nullist, siis et kogu massiivi sisu tagastada, peame tsüklit alustama 0-st ning ning tsükkel peab käima seni, kuni indeks on väiksem kui massiivi suurus (`i < massiiv.length`)
-
+Kuvame `for` tsükli abil massiivi sisu. Kuna massiivi loendamine hakkab nullist, siis et kogu massiivi sisu tagastada, peame tsüklit alustama 0-st ning ning tsükkel peab käima seni, kuni indeks on väiksem kui massiivi suurus (`i < massiiv.length`)  
+Tsüklit saab kasutada ka _string_'ide puhul, sellisel juhul käsitletakse indeksit kui ühte tähemärki.
 
 ```javascript
 var massiiv = ["üks", "kaks", "kolm"];
@@ -83,8 +93,19 @@ for(var i = 0; i < massiiv.length; i++) {
 
 üks  
 kaks  
-kolm  
+kolm 
+
+// Tekstiga näide
+var tekst = "123";
+for(var i = 0; i < tekst.length; i++) {
+    console.log(tekst[i]);
+}
+
+1
+2
+3
 ```
+
 ### Funktsioon
 Funktsioon on jupp koodi, mis on üldiselt mõeldud korduvaks kasutamiseks, et vältida koodi kordumist. Funktsioonile saab kaasa anda parameetreid ning funktsioon saab ka tagastada väärtuse.
 ```javascript
@@ -114,6 +135,29 @@ var pall = {
 
 
 ```
+
+## HTML manipuleerimine
+HTML dokument sisaldab tervet veebilehte, mis kasutajale nähtaval on ning javascripti abiga saab seda kõike muuta.  
+Selleks on selline globaalne muutuja nagu `document`, mille kaudu seda javascripti koodiga teha saame.
+
+Esimene asjana proovime salvestada HTML elemendi muutujasse. Oletame, et meil on selline element:
+```html
+<h1 id="pealkiri"></h1>
+```
+Selleks on järgmine käsklus:
+```javascript
+var pealkiri = document.getElementById("pealkiri");
+```
+Nüüd on meil see HTML element muutujana olemas. Kui nüüd konsooli kirjutada see muutuja:  
+`> pealkiri`
+Siis konsool tagastab selle elemendi:  
+`<   <h1 id="pealkiri"></h1>`
+
+See ei anna meile eriti lisainfot selle elemendi kohta. Igal elemendil on vaikimisi väga palju omadusi. Üks nipp kuidas konsooli tagastada element sellisel kujul, et näha kõiki neid omadusi, on tagastada massiiv, mille üks liige on see sama element:  
+
+`> [pealkiri]`
+
+![](tigu.hk.tlu.ee/~jaan.koppe/img/html-element-konsool.png)
 ## Versioonihaldus
 
 Loengus proovisime läbi kõige lihtsama variandi kuidas versioonihaldust teha ning natuke püüdsin ka rääkida, miks see parem on kui lihtsalt FTP kaudu faile edasi-tagasi liigutada.
