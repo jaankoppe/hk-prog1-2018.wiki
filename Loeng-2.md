@@ -1,6 +1,6 @@
 ## Teemad
 1. [Javascripti andmetüübid](#javascripti-andmetüübid)
-
+2. Graafikakontekst, Canvas element
 
 ## Javascripti andmetüübid
 Javascriptil on järgmised andmetüübid:  
