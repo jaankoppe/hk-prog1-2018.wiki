@@ -157,7 +157,27 @@ See ei anna meile eriti lisainfot selle elemendi kohta. Igal elemendil on vaikim
 
 `> [pealkiri]`
 
-![](tigu.hk.tlu.ee/~jaan.koppe/img/html-element-konsool.png)
+![](http://tigu.hk.tlu.ee/~jaan.koppe/img/html-element-konsool.png)  
+_Noolte peale vajutades, avaneb selline pilt._  
+
+Selle elemendi sisu, ehk mis elemendi avaneva ja lõppeva tag-i vahepeal ( `<h1>sisu</h1>` ) omaduseks on `innerHTML`
+```javascript
+console.log(pealkiri.innerHTML); // ""
+pealkiri.innerHTML = "See on pealkiri";
+console.log(pealkiri) // "See on pealkiri"
+
+/*
+innerHTML nagu nimigi ütleb, on elemendi "sisemine HTML", ehk siis selles elemendis olev html kood,  
+mis omakorda tähendab seda, et sellisel moel saab lisada otse ka HTML-i, mitte ainult tavalist teksti
+*/
+
+pealkiri.innerHMTL = '<a href="#">See on lingiga pealkiri</a>';
+/*
+Jälgige jutumärkide kasutust - välimised on ühekordsed ('') ning sisemised on kahekordsed ("")
+*/
+```
+
+
 ## Versioonihaldus
 
 Loengus proovisime läbi kõige lihtsama variandi kuidas versioonihaldust teha ning natuke püüdsin ka rääkida, miks see parem on kui lihtsalt FTP kaudu faile edasi-tagasi liigutada.
