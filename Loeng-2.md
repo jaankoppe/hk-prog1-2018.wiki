@@ -11,3 +11,30 @@ Javascriptil on järgmised andmetüübid:
 * Undefined - Kui muutuja on deklareeritud, kuid väärtust ei ole antud, siis selle muutuja väärtuseks on undefined
 * Object - Tavaline javascripti objekt koosneb võtme ja väärtuse paaridest, kus võti on String tüüpi ning väärtus võib olla mis iganes tüüpi.
 * Function - on tavaline objekt, mida on võimalik "käivitada" või "välja kutsuda" (_callable)_
+
+## Javascripti graafikakontekst
+Graafika joonistamiseks on selline HTML element nagu `<canvas>`.
+
+```html
+<style>
+#canvas {
+  border: 1px solid #000000; /* lisame piirjoone, et joonistusala oleks nähtav */
+}
+</style>
+<canvas id="canvas" width="500" height="300"></canvas>
+```
+Atribuudid width ja height määravad canvase suuruse pikslites.  
+Canvase suurust saab muuta ka javascripti abil:
+```javascript
+var canvas = document.getElementById("canvas");
+canvas.width = 500;
+canvas.height = 300;
+```
+Kui canvase suurust muuta CSS-i kaudu, siis muutub canvas ainult visuaalselt, kuid resolutsioon jääb samaks.  
+  
+Järgmise sammuna, et saaksime graafikat canvasele joonistada, on meil vaja muutujana graafikakonteksti.  
+Selle järel saame hakata kasutama kontekstile kuuluvaid meetodeid, et canvasele joonistada.
+```javascript
+var ctx = canvas.getContext("2d");
+ctx.fillRect(10,10,20,20); // joonistab ristküliku asukohta x:10, y:10, mille suurus on 20x20px.
+```
