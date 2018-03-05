@@ -9,9 +9,6 @@
   * [funktsioon](#funktsioon)
   * [objekt](#objekt)
 * [HTML manipuleerimine](#html-manipuleerimine)
-  * väärtuse (_value_) ja elemendi sisu(_innerHTML_) tagastamine ja muutmine
-  * uue elemendi loomine
-  * elemendi lisamine teise elemendi sisse
 * [Versioonihaldus](#versioonihaldus)
 
 ## Mis on Javascript
