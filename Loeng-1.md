@@ -176,7 +176,14 @@ pealkiri.innerHMTL = '<a href="#">See on lingiga pealkiri</a>';
 Jälgige jutumärkide kasutust - välimised on ühekordsed ('') ning sisemised on kahekordsed ("")
 */
 ```
+Viimane asi mis tegime, oli koodi abil uue elemendi loomine kasutades `document.createElement()` meetodit.  
+```javascript
+var link = document.createElement("a"); // Loome uue tühja lingi elemendi ning lisame selle muutujasse 'link'
+link.innerHTML = "See on link"; // Anname lingile teksti, et see oleks visuaalselt nähtav
+link.href = "#"; // anname elemendile aadressi, ilma href omaduseta, ei oleks a element link.
 
+document.body.appendChild(link); // lisame selle lingi HTML dokumenti.
+```
 
 ## Versioonihaldus
 
