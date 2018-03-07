@@ -31,10 +31,45 @@ canvas.width = 500;
 canvas.height = 300;
 ```
 Kui canvase suurust muuta CSS-i kaudu, siis muutub canvas ainult visuaalselt, kuid resolutsioon jääb samaks.  
+
+### Koordinaatsüsteem
+
+Arvestades, et x-telg on horisontaalne ja y-telg vertikaalne, siis üldiselt arvutigraafikas ning ka canvasel on kahemõõtmelise koordinaatsüsteemi lähtekoht ülemine vasak punkt,  
+kus x ja y väärtus on 0 ning ühik on 1 piksel, kusjuures **y väärtus kasvab alla poole**.  
+
+![](https://mdn.mozillademos.org/files/224/Canvas_default_grid.png)  
+_[Mozilla Developer Network - Drawing shapes with canvas](https://developer.mozilla.org/en-US/docs/Web/API/Canvas_API/Tutorial/Drawing_shapes)_
   
+### Ristküliku joonistamise näide
+
 Järgmise sammuna, et saaksime graafikat canvasele joonistada, on meil vaja muutujana graafikakonteksti.  
-Selle järel saame hakata kasutama kontekstile kuuluvaid meetodeid, et canvasele joonistada.
+Selle järel saame hakata kasutama **kontekstile kuuluvaid meetodeid**, et canvasele joonistada.
 ```javascript
-var ctx = canvas.getContext("2d");
+var ctx = canvas.getContext("2d"); // 2D graafika, võimalus kasutada ka väärtust "webgl", mis joonistab kasutades graafikakaarti
 ctx.fillRect(10,10,20,20); // joonistab ristküliku asukohta x:10, y:10, mille suurus on 20x20px.
 ```
+
+### Joone joonistamine
+
+Sirgete joonte joonistamiseks on meetodid `moveTo()` ja `lineTo()`.  
+moveTo(x,y) paigutab mõtteliselt "pliiatsi" asukohta (x,y) ning lineTo(x,y) "tõmbab joone" alatest viimasest moveTo(x,y) asukohtast kuni lineTo(x,y) meetodis määratud asukohta (x,y).
+
+```javascript
+// Joonistab musta värvi ühe piksli paksuse joone diagonaalis vasakult ülevalt paremale alla nurka  
+// (juhul kui canvase suurus on 500x300)
+ctx.beginPath();
+ctx.moveTo(0,0);
+ctx.lineTo(500,300);
+ctx.stroke();
+```
+
+### Põhilised joonistamise meetodid
+
+moveTo(x,y) - 
+lineTo(x,y) - 
+fillRect(x,y,width,height) - 
+arc(x,y,r,sAngle,eAngle) - Kaare joonistamiseks, x ja y on asukoht, r on raadius, ning sAngle ja eAngle on nurga
+
+Joonistamine toimub järjestikku, see tähendab, et iga järgnev joonistamise käsklus joonistab eelmisele peale,  
+mitte ei kustuta eelmist eest ära.  
+Canvase kustutamiseks on eraldi meetod `ctx.clearRect(x,y,width,height)`
