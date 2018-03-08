@@ -10,7 +10,17 @@ Javascriptil on järgmised andmetüübid:
 * [Null](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Null) - null väljendab seda, et muutuja ei viita ühelegi objektile.
 * [Undefined](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Undefined) - Kui muutuja on deklareeritud, kuid väärtust ei ole antud, siis selle muutuja väärtuseks on undefined
 * [Object](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Object) - Tavaline javascripti objekt koosneb võtme ja väärtuse paaridest, kus võti on String tüüpi ning väärtus võib olla mis iganes tüüpi.
-* [Function](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Function) - on tavaline objekt, mida on võimalik "käivitada" või "välja kutsuda" (_callable)_
+* [Function](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Function) - on tavaline objekt, mida on võimalik "käivitada" või "välja kutsuda" (_callable)_  
+
+### Tüübi kontrollimine
+Andmetüübi kontrollimiseks on [typeof](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/typeof) operaator.
+
+```javascript
+var types = ["tekst", 10, true, null, undefined, {}, [], Function];
+for(var i = 0; i < types.length; i++) {
+  console.log(types[i], "is type of " + typeof types[i]);
+}
+```
 
 ## Javascripti graafikakontekst
 Graafika joonistamiseks on selline HTML element nagu `<canvas>`.
@@ -62,14 +72,44 @@ ctx.moveTo(0,0);
 ctx.lineTo(500,300);
 ctx.stroke();
 ```
+### Kaare joonistamine
+Kaare joonistamiseks on meetod `arc(x,y,r,sAngle,eAngle, cc)`.  
+x - keskkoht x teljel  
+y - keskkoht y teljel  
+r - raadius  
+sAngle - kaare alguse nurk radiaanides, kus väärtus 0 on "kella kolme suunas".  
+eAngle - kaare lõpu nurk radiaanides.  
+cc - ( counterclockwise - valikuline parameeter, vaikimisi false. kaare joonistamise suund )  
 
-### Põhilised joonistamise meetodid
+```javascript
+// Ringi joonistamine kaare meetodil:
 
-moveTo(x,y) - 
-lineTo(x,y) - 
-fillRect(x,y,width,height) - 
-arc(x,y,r,sAngle,eAngle) - Kaare joonistamiseks, x ja y on asukoht, r on raadius, ning sAngle ja eAngle on nurga
+ctx.beginPath();
+ctx.arc(100, 100, 50, 0, 2*Math.PI);
+ctx.stroke();
+```
 
-Joonistamine toimub järjestikku, see tähendab, et iga järgnev joonistamise käsklus joonistab eelmisele peale,  
-mitte ei kustuta eelmist eest ära.  
-Canvase kustutamiseks on eraldi meetod `ctx.clearRect(x,y,width,height)`
+eAngle väärtuse määramisel kasutan matemaatiliste arvutuste tegemiseks mõeldud objekti `Math`.  
+Matemaatikast teame, et täisring on 360 kraadi. 360 kraadi = 6.28319 radiaani ehk 2 piid.  
+Kui algus nurk sAngle on 0, siis ringi saamiseks peab lõpu nurk olema `2 * Math.PI`  
+
+![](https://www.w3schools.com/tags/img_arc.gif)  
+_[w3schools - HTML canvas arc() Method](https://www.w3schools.com/tags/canvas_arc.asp)_
+
+### Teksti joonistamine
+
+### Pildid
+
+### Värvid
+Kujundite värvimiseks on omadused `strokeStyle` ja `fillStyle`, millele saab omistada värvi väärtusi HEX, RGB või RGBA formaadis.  
+Vaikimisi väärtus on must (#000000) Neid tuleks kasutada peale `beginPath()` -i.  
+
+```javascript
+ctx.beginPath();
+ctx.strokeStyle = "rgb(255,0,0)"; // punane ringjoon
+ctx.fillStyle = "#00ff00"; // roheline täitevärv
+ctx.arc(100, 100, 50, 0, 2*Math.PI);
+ctx.stroke(); // joonistamine ringjoone
+ctx.fill(); // joonistame ringi koos värviga
+```
+
