@@ -23,6 +23,9 @@ for(var i = 0; i < types.length; i++) {
 ```
 
 ## Javascripti graafikakontekst
+Graafika joonistamise eesmärk sellel kursusel on visuaalne tagasiside ning see aitab paremini aru saada sellest mida kood teeb.  
+Samuti saab graafiliste näidete abil näidata kuidas siduda erinevaid valdkondi programmeerimisega (näiteks matemaatika, füüsika või graafiline disain)
+
 Graafika joonistamiseks on selline HTML element nagu `<canvas>`.
 
 ```html
