@@ -97,12 +97,16 @@ Kui algus nurk sAngle on 0, siis ringi saamiseks peab lõpu nurk olema `2 * Math
 _[w3schools - HTML canvas arc() Method](https://www.w3schools.com/tags/canvas_arc.asp)_
 
 ### Teksti joonistamine
+[Mozilla Developer Network - Drawing Text](https://developer.mozilla.org/en-US/docs/Web/API/Canvas_API/Tutorial/Drawing_text)
 
 ### Pildid
+[Mozilla Developer Network - Using Images](https://developer.mozilla.org/en-US/docs/Web/API/Canvas_API/Tutorial/Using_images)
 
 ### Värvid
 Kujundite värvimiseks on omadused `strokeStyle` ja `fillStyle`, millele saab omistada värvi väärtusi HEX, RGB või RGBA formaadis.  
 Vaikimisi väärtus on must (#000000) Neid tuleks kasutada peale `beginPath()` -i.  
+  
+[Mozilla Developer Network - Applying styles and colors](https://developer.mozilla.org/en-US/docs/Web/API/Canvas_API/Tutorial/Applying_styles_and_colors)
 
 ```javascript
 ctx.beginPath();
