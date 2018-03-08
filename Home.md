@@ -7,7 +7,7 @@ Iga loengu juures on ka läbivalt viiteid materjalidele.
 Siin on loengute lõikes lühidalt kirjas, mis teemad on kavas. Sõltuvalt tasemest ja tempost võib kava muutuda.
 
 1. [22. veebruar](https://github.com/jaankoppe/hk-prog1-2018/wiki/Loeng-1) - Alustalade kordamine; javascripti süntaks; HTML manipulatsioon; browseri keskkond; Git.
-2. [8. märts](https://github.com/jaankoppe/hk-prog1-2018/wiki/Loeng-2) - Andmetüüpidest lähemalt, Object; Graafikakontekst
+2. [8. märts](https://github.com/jaankoppe/hk-prog1-2018/wiki/Loeng-2) - Andmetüüpidest lähemalt, Graafikakontekst
 3. 22 märts - Animatsioonid. Mänguloogika
 4. 12 aprill - Objektorienteeritud programmeerimine. Prototype
 5. 10 mai - JSON ja serverist andmete pärimine. API integratsioon.
