@@ -4,13 +4,13 @@
 
 ## Javascripti andmetüübid
 Javascriptil on järgmised andmetüübid:  
-* String - tekstiline väärtus, koodis jutumärkide vahel - "See on String", "10.80"
-* Number - arvväärtus - 1, 3.14
-* Boolean - true või false
-* Null - null väljendab seda, et muutuja ei viita ühelegi objektile.
-* Undefined - Kui muutuja on deklareeritud, kuid väärtust ei ole antud, siis selle muutuja väärtuseks on undefined
-* Object - Tavaline javascripti objekt koosneb võtme ja väärtuse paaridest, kus võti on String tüüpi ning väärtus võib olla mis iganes tüüpi.
-* Function - on tavaline objekt, mida on võimalik "käivitada" või "välja kutsuda" (_callable)_
+* [String](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String) - tekstiline väärtus, koodis jutumärkide vahel - "See on String", "10.80"
+* [Number](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Number) - arvväärtus - 1, 3.14
+* [Boolean](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Boolean) - true või false
+* [Null](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Null) - null väljendab seda, et muutuja ei viita ühelegi objektile.
+* [Undefined](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Undefined) - Kui muutuja on deklareeritud, kuid väärtust ei ole antud, siis selle muutuja väärtuseks on undefined
+* [Object](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Object) - Tavaline javascripti objekt koosneb võtme ja väärtuse paaridest, kus võti on String tüüpi ning väärtus võib olla mis iganes tüüpi.
+* [Function](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Function) - on tavaline objekt, mida on võimalik "käivitada" või "välja kutsuda" (_callable)_
 
 ## Javascripti graafikakontekst
 Graafika joonistamiseks on selline HTML element nagu `<canvas>`.
