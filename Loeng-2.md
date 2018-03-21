@@ -1,6 +1,7 @@
 ## Teemad
 1. [Javascripti andmetüübid](#javascripti-andmetüübid)
 2. [Graafikakontekst, Canvas element](#javascripti-graafikakontekst)
+3. [Hiire asukoht](#hiire-asukoht)
 
 ## Javascripti andmetüübid
 Javascriptil on järgmised andmetüübid:  
@@ -116,7 +117,22 @@ ctx.beginPath();
 ctx.strokeStyle = "rgb(255,0,0)"; // punane ringjoon
 ctx.fillStyle = "#00ff00"; // roheline täitevärv
 ctx.arc(100, 100, 50, 0, 2*Math.PI);
-ctx.stroke(); // joonistamine ringjoone
+ctx.stroke(); // joonistame ringjoone
 ctx.fill(); // joonistame ringi koos värviga
 ```
 
+## Hiire asukoht
+
+Veebilehel kursori koordinaatide tuvastamiseks on hiirega seotud sündmuste ( [MouseEvent](https://developer.mozilla.org/en-US/docs/Web/API/MouseEvent)) omadusteks `clientX` ja `clientY`, mis on relatiivne dokumendi ülevast vasakust servast.  
+Kui tahame canvase suhtes hiire koordinaate, siis peame arvestama ka canvase asukohaga, mida saab teha kasutades meetodit `canvas.getBoundingClientRect()` mis tagastab objekti omadustega `x, y, width, height`.  
+
+```javascript
+// canvase asukoht
+var canvasLocation = canvas.getBoundingClientRect();
+// kui hiir liigub canvase peal, siis logitakse hiire x ja y koordinaat canvase suhtes.
+canvas.addEventListener("mousemove", function(e) {
+  hx = e.clientX - canvasPosition.x;
+  hy = e.clientY - canvasPosition.y;
+  console.log(hx, hy);
+});
+```
