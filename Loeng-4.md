@@ -5,6 +5,10 @@
 
 ## Objektorienteeritud programmeerimine Javascriptis
 
+### Klass
 
+### Objekt
+
+### Põlvnemine
 
 ## Prototype
