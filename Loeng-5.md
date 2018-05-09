@@ -1,0 +1,1 @@
+## JSON ja serverist andmete pärimine. API integratsioon.
