@@ -10,7 +10,7 @@ Siin on loengute lõikes lühidalt kirjas, mis teemad on kavas. Sõltuvalt tasem
 2. [8. märts](https://github.com/jaankoppe/hk-prog1-2018/wiki/Loeng-2) - Andmetüüpidest lähemalt, Graafikakontekst
 3. 22 märts - Animatsioonid. Mänguloogika
 4. 12 aprill - Objektorienteeritud programmeerimine. Prototype
-5. 10 mai - JSON ja serverist andmete pärimine. API integratsioon.
+5. [10 mai](https://github.com/jaankoppe/hk-prog1-2018/wiki/Loeng-5) - JSON ja serverist andmete pärimine. API integratsioon.
 6. 24 mai - Kordamine, küsimused/vastused.
 7. 8 juuni - Eksamitööde kaitsmine
 
