@@ -44,6 +44,7 @@ xhr.open("GET", "http://tigu.hk.tlu.ee/~kairo.koik/loeng/26_04_2018/api.php", tr
 // mis tähendab, et üleval olev funktsioon käivitub siis, kui serverilt on saadud vastus.
 xhr.send();
 ```
+Lisaks peab arvestama ka sellega, et olenevalt serveri seadistustest, võib vaja minna, et javascripti fail asuks sama domeeni peal, kuhu tehakse serveri päring. Näiteks localhost -ina kohalikus masinas tigule päringut teha ei õnnestunud.
 
 [Staatuskoodide spetsifikatsioon](https://www.w3.org/Protocols/rfc2616/rfc2616-sec10.html)
 
