@@ -7,11 +7,32 @@
 
 Sisuliselt on objektorienteeritus see, kuidas kirjeldatakse erinevad koodiosad ning kuidas tekitatakse nende vahel seosed ja struktuur. See aitab koodibaasi suurenemisel selles paremini navigeerida ja aru saada mis toimub.
 
-On defineeritud selline märksõna nagu `class`, millega kirjeldatakse ära objekti struktuur. Javascriptis on klass sisuliselt funktsioon, mille abil saab luua uusi objekte, milledel on klassis määratud omadused juba olemas.
-
 ### Klass
 
+On defineeritud selline märksõna nagu `class`, millega kirjeldatakse ära objekti struktuur. Javascriptis on klass sisuliselt funktsioon, mille abil saab luua uusi objekte, milledel on klassis määratud omadused juba olemas.
+
+```javascript
+class Ruut {
+  // konstruktori meetodi parameetrid on hiljem objekti loomisel klassi argumendid,
+  // mille abil saab luua juba vastavate väärtustega objektid (all poole Objekti alapeatükis näide)
+  constructor(x,y,side) {
+    this.x = x;
+    this.y = y;
+    this.side = side;
+    this.joonista(); // konstruktoris olev kood kutsutakse välja kohe objekti loomisel
+  }
+  joonista() {
+    ctx.fillRect(this.x, this.y, this.side, this.side);
+  }
+}
+```
 ### Objekt
+
+Objekt on OOP kontekstis siis klassi abil loodud objekt, millel on siis vastavad omadused.
+
+```javascript
+var ruut = new Ruut(10, 20, 50); // ruut.x = 10, ruut.y = 20, ruut.side = 50;
+```
 
 ### Põlvnemine
 
