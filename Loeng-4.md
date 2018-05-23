@@ -28,7 +28,7 @@ class Ruut {
 ```
 ### Objekt
 
-Objekt on OOP kontekstis siis klassi abil loodud objekt, millel on siis vastavad omadused.
+Objekt on OOP kontekstis klassi abil loodud objekt, millel on vastavad omadused.
 
 ```javascript
 var ruut = new Ruut(10, 20, 50); // ruut.x = 10, ruut.y = 20, ruut.side = 50;
@@ -36,4 +36,7 @@ var ruut = new Ruut(10, 20, 50); // ruut.x = 10, ruut.y = 20, ruut.side = 50;
 
 ### Põlvnemine
 
+Kui rakendus läheb keerulisemaks, siis võib tekkida vajadus muuta objektide struktuuri, et vältida korduvat koodi, mis põhjustab selle, et millegi muutmiseks peab mitmest kohast sama koodi muutma.
+
+Eelnevalt me tegime klassi Ruut, kuid saame minna veel üldisemaks, tehes näiteks klassi Kujund, millele anname kõik omadused, mis kehtivad kõikidele kujunditele (näiteks koordinaadid)
 ## Prototype
