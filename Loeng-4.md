@@ -1,7 +1,6 @@
 ## Teemad
 
 1. [Objektorienteeritud programmeerimine Javascriptis](#objektiorienteeritud-programmeerimine-javascriptis)
-2. [Prototype](#prototype)
 
 ## Objektorienteeritud programmeerimine Javascriptis
 
@@ -39,4 +38,21 @@ var ruut = new Ruut(10, 20, 50); // ruut.x = 10, ruut.y = 20, ruut.side = 50;
 Kui rakendus läheb keerulisemaks, siis võib tekkida vajadus muuta objektide struktuuri, et vältida korduvat koodi, mis põhjustab selle, et millegi muutmiseks peab mitmest kohast sama koodi muutma.
 
 Eelnevalt me tegime klassi Ruut, kuid saame minna veel üldisemaks, tehes näiteks klassi Kujund, millele anname kõik omadused, mis kehtivad kõikidele kujunditele (näiteks koordinaadid)
-## Prototype
+
+```javascript
+
+class Kujund {
+  constructor(x, y) {
+    this.x = x;
+    this.y = y;
+  }
+}
+
+class Ruut extends Kujund {
+  constructor(x,y,side) {
+    super(x,y); // käivitatakse Kujundi konstruktor (this.x = x, this.y = y)
+    this.side = side;
+  }
+  ...
+}
+```
