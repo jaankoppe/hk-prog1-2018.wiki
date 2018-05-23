@@ -52,3 +52,8 @@ Lisaks peab arvestama ka sellega, et olenevalt serveri seadistustest, võib vaja
 
 Kõik suuremad teenusepakkujad ja ka paljud väiksemad võimaldavad info liikumist läbi liidese, mis tähendab, et teiste teenusepakkujate funktsionaalsust saab oma teenuse või veebilehel kasutada. Seda nii serveri poolel kui ka kliendi poolel. Kuna antud kursus tegeleb kliendipoolsete rakendustega, siis vaatame kuidas integreerida mõnda välist teenust enda veebilehele.
 
+API on sisuliselt veebiserveris töötav serveripoolne rakendus, kuhu päringu esitamisel tehakse andmebaasi päring, ning kuvatakse mingil kujul vastusena tagasi.
+Tüüpiliselt on API pakkujad tenusepakkujad, kuhu klient peab konto registreerima ning kui hästi, siis saab ka mingis mahus tasuta seda API -d kasutada. Sõltuvalt teenusepakkuja lahendusest genereeritakse konto loomisel ka liidese võti ( API key), mida peab päringu tegemisel kasutama, et vastust saada. Lisaks on ka API pakkjual huvi mõõta sinu kasutust ja raha küsida, kui tasuta piir saab ületatud.
+
+Kasutame siin materjalis sellist API-d nagu [openweathermap](https://openweathermap.org/), millega saame pärida ilmateadet.
+
